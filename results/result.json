@@ -1,0 +1,16 @@
+{
+ "name": "unsup_dec",
+ "group": "UNSUP",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, NMI above random-init",
+ "metric": "NMI",
+ "value": 0.6232,
+ "chance": 0.2461,
+ "first10_loss": 0.20421,
+ "last10_loss": 0.06645,
+ "gpu_h": 0.004,
+ "gpu": "1",
+ "date": "2026-12-14 15:40",
+ "notes": "AE pre-training loss checked; KL refinement after k-means init"
+}
